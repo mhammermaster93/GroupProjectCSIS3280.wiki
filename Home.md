@@ -1,7 +1,7 @@
 Welcome to the GroupProjectCSIS3280 wiki!
 ## 1.	Project description
 Responsibilities of group members:
-Ewa Ferens: Database design, sql file, UML diagrams
+Ewa Ferens: Database design, SQL file, UML diagrams
 
 
 
@@ -29,26 +29,26 @@ Notes: primary key , * foreign key
       phone: VARCHAR(20)
       dob: DATE
       reservationNr: INT()
- startDate: DATE
- endDate: DATE
- finalPrice: DECIMAL (4,2)
- paymentDate: DATE
- roomNr VARCHAR(4)
- Room.type: VARCHAR(20)
- ServiceNr: VARCHAR (4)
- Service.type: VARCHAR(20)
-Service.price: DECIMAL (4,2)
+      startDate: DATE
+      endDate: DATE
+      finalPrice: DECIMAL (4,2)
+      paymentDate: DATE
+      roomNr VARCHAR(4)
+      Room.type: VARCHAR(20)
+      ServiceNr: VARCHAR (4)
+      Service.type: VARCHAR(20)
+      Service.price: DECIMAL (4,2)
       Notes:  All data constrained: NOT NULL
-### 3. UML diagrams for Hotel Booking Application
+## 3. UML diagrams for Hotel Booking Application
 ### 3.1. Use case diagram
 See Documentation.
 ### 3.2. Class diagram with navigability arrows 
 See Documentation.
 3.3. Class diagrams with attributes and methods
 See Documentation.
-### 4. Meeting minutes
+## 4. Meeting minutes
 
-### 5. User manual
+## 5. User manual
 
 
-### References
+## References
