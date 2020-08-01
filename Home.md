@@ -44,7 +44,7 @@ Notes: primary key , * foreign key
 See Documentation.
 ### 3.2. Class diagram with navigability arrows 
 See Documentation.
-3.3. Class diagrams with attributes and methods
+### 3.3. Class diagrams with attributes and methods
 See Documentation.
 ## 4. Meeting minutes
 
